@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Documento de Ayuda</title>
+
+<style>
+
+body{
+    background-color:#0f0f0f;
+    color:#e4e4e4;
+    font-family:Arial, Helvetica, sans-serif;
+    margin:0;
+    padding:40px;
+    line-height:1.7;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+h1{
+    font-size:40px;
+    color:#58a6ff;
+    border-bottom:2px solid #2a2a2a;
+    padding-bottom:10px;
+}
+
+h2{
+    margin-top:50px;
+    color:#58a6ff;
+    border-left:4px solid #58a6ff;
+    padding-left:12px;
+}
+
+h3{
+    margin-top:30px;
+    color:#ffffff;
+}
+
+p{
+    color:#d0d0d0;
+}
+
+code{
+    background:#1c1c1c;
+    padding:3px 6px;
+    border-radius:5px;
+    color:#79c0ff;
+}
+
+.section{
+    background:#161616;
+    padding:25px;
+    border-radius:12px;
+    margin-top:20px;
+    border:1px solid #262626;
+}
+
+ul{
+    padding-left:25px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+.note{
+    background:#202020;
+    padding:15px;
+    border-left:4px solid #58a6ff;
+    border-radius:8px;
+    margin-top:15px;
+}
+
+.footer{
+    margin-top:60px;
+    text-align:center;
+    opacity:0.7;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Documento de Ayuda – Sistema de Comandos del Bot</h1>
+
+<div class="section">
+
+<h2>1. Introducción</h2>
+
+<p>
+Bienvenido al documento de ayuda del sistema de comandos.
+</p>
+
+<p>
+Este sistema está gestionado por bots (sistemas automatizados) y se utiliza principalmente en transmisiones en vivo y en el servidor de Discord. En fases posteriores, su uso podrá ampliarse al público general.
+</p>
+
+<p>
+Si estás consultando este documento, probablemente has accedido a él mediante el canal de ItsSonic utilizando el comando <code>!help</code>.
+</p>
+
+<p>
+El propósito de este documento es explicar el funcionamiento del bot, sus comandos y las normas básicas de uso.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>2. Comandos del Bot</h2>
+
+<p>
+A continuación se detallan los comandos disponibles junto con su función y forma de uso.
+</p>
+
+<h3>2.1 <code>!ID &lt;ID&gt;</code></h3>
+
+<p>
+Este comando permite solicitar al streamer la ejecución o revisión de una ID específica.
+</p>
+
+<ul>
+<li>Acepta únicamente valores numéricos.</li>
+<li>Puede utilizarse con IDs de distinta longitud.</li>
+<li>También es posible enviar la ID directamente en un mensaje sin usar el comando.</li>
+</ul>
+
+<div class="note">
+Ejemplo:<br>
+“Hola Sonic, ¿podrías jugar mi ID? Es 123456”
+</div>
+
+<div class="note">
+Nota:<br>
+El sistema aplica filtros para evitar confundir números comunes dentro del chat con IDs válidas, reduciendo así falsos positivos.
+</div>
+
+<h3>2.2 <code>!lvlname &lt;nombre&gt;</code></h3>
+
+<p>
+Este comando registra el nombre de un nivel.
+</p>
+
+<ul>
+<li>Es obligatorio utilizar el prefijo <code>!lvlname</code>.</li>
+<li>Solo se permite texto plano.</li>
+<li>No se aceptan números dentro del nombre.</li>
+</ul>
+
+<div class="note">
+Ejemplo:<br>
+<code>!lvlname Bloodbath</code>
+</div>
+
+<p>
+El formato debe respetarse estrictamente para asegurar la correcta interpretación del sistema.
+</p>
+
+<h3>2.3 <code>!myid</code></h3>
+
+<p>
+Este comando permite al usuario consultar las IDs que han sido registradas correctamente por el sistema asociadas a su cuenta.
+</p>
+
+<h3>2.4 <code>!position</code></h3>
+
+<p>
+Este comando muestra la posición de una ID dentro de la cola de revisión.
+</p>
+
+<p>
+Funcionamiento de la cola:
+</p>
+
+<ul>
+<li>Las solicitudes se almacenan en orden de llegada.</li>
+<li>El streamer puede revisarlas en orden o de manera aleatoria según su criterio.</li>
+</ul>
+
+<div class="note">
+Nota:<br>
+En la práctica, es más probable que la revisión se realice de forma aleatoria.
+</div>
+
+<h3>2.5 <code>!help</code></h3>
+
+<p>
+Este comando devuelve un enlace a este documento de ayuda.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>3. Sistema de Moderación</h2>
+
+<h3>3.1 Generalidades</h3>
+
+<p>
+El sistema de moderación es de uso exclusivo para el equipo de moderadores.
+</p>
+
+<p>
+Su finalidad es mantener el orden, la seguridad y el correcto funcionamiento de la comunidad.
+</p>
+
+<p>
+Las sanciones solo se aplican en caso de incumplimiento de las normas establecidas.
+</p>
+
+<h3>3.2 Reglas del canal</h3>
+
+<p>No está permitido:</p>
+
+<ul>
+<li>Spam o walltext</li>
+<li>Insultos o lenguaje ofensivo hacia cualquier usuario, incluido el streamer</li>
+<li>Uso indebido o abusivo del sistema de comandos</li>
+<li>Explotación de errores o vulnerabilidades del sistema</li>
+</ul>
+
+<h3>3.3 Sanciones</h3>
+
+<p>
+El incumplimiento de las normas puede derivar en sanciones progresivas, que incluyen advertencias, restricciones temporales o expulsión permanente.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>4. Sistema de Advertencias (Warns)</h2>
+
+<p>
+Las advertencias constituyen la sanción más leve.
+</p>
+
+<p>
+Se aplican a infracciones menores, como spam leve o comportamiento inadecuado de baja gravedad.
+</p>
+
+<p>
+Funcionamiento:
+</p>
+
+<ul>
+<li>3 advertencias resultan en mute automático.</li>
+<li>Advertencias adicionales pueden derivar en sanciones más severas.</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>5. Sistema de Muteo</h2>
+
+<p>
+El muteo es una sanción intermedia.
+</p>
+
+<p>
+Equivale funcionalmente a dos advertencias automáticas.
+</p>
+
+<p>
+Se aplica en casos como:
+</p>
+
+<ul>
+<li>Spam repetido</li>
+<li>Walltext</li>
+<li>Insultos de gravedad moderada</li>
+</ul>
+
+<p>
+La duración del muteo es determinada por un moderador.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>6. Sistema de Baneo</h2>
+
+<p>
+El baneo es la sanción más severa dentro del sistema.
+</p>
+
+<p>
+Puede aplicarse de forma inmediata o como resultado de reincidencia.
+</p>
+
+<p>
+Incluye, pero no se limita a:
+</p>
+
+<ul>
+<li>Insultos graves hacia el streamer o la comunidad</li>
+<li>Conducta reiteradamente disruptiva</li>
+<li>Envío de contenido inapropiado</li>
+<li>Violaciones repetidas de las normas</li>
+</ul>
+
+</div>
+
+<div class="section">
+
+<h2>7. Sistema Automatizado de Moderación</h2>
+
+<p>
+Algunas acciones pueden ser ejecutadas automáticamente por el bot mediante sistemas de detección y comandos internos.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>8. Sistema de Mensajes de IA</h2>
+
+<p>
+El bot incluye un sistema de respuestas automáticas basado en inteligencia artificial.
+</p>
+
+<p>
+Características:
+</p>
+
+<ul>
+<li>No posee memoria.</li>
+<li>No almacena información de conversaciones previas.</li>
+<li>Responde únicamente en función de su configuración actual.</li>
+</ul>
+
+<h3>8.1 Activación del bot</h3>
+
+<p>
+El sistema de IA se activa cuando el mensaje contiene alguno de los siguientes identificadores:
+</p>
+
+<ul>
+<li>mikunakanobot</li>
+<li>mikunakano</li>
+<li>miku</li>
+<li>nakano</li>
+<li>bot</li>
+</ul>
+
+<h3>8.2 Comportamiento del sistema</h3>
+
+<p>
+Debido a que la detección se basa en palabras clave, el bot puede activarse en mensajes no dirigidos a él si contienen dichos términos.
+</p>
+
+<p>
+Para reducir activaciones no deseadas, puede utilizarse variación ortográfica de los identificadores.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>9. Cierre</h2>
+
+<p>
+Este sistema ha sido diseñado para mantener una comunidad organizada, estable y funcional.
+</p>
+
+<p>
+El uso del sistema implica la aceptación de las normas y condiciones descritas en este documento.
+</p>
+
+</div>
+
+<div class="footer">
+Documento oficial del sistema de ayuda y moderación
+</div>
+
+</div>
+
+</body>
+</html>
